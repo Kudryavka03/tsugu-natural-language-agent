@@ -12,6 +12,10 @@
     "dist"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kudryavka03/tsugu-natural-language-agent.git"
+  },
   "scripts": {},
   "keywords": [
     "chatbot",
