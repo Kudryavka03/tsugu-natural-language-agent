@@ -2,6 +2,9 @@
   "name": "koishi-plugin-tsugu-natural-language-agent",
   "description": "一个用自然语言去描述执行Tsugu的语句的Agent",
   "version": "0.0.1",
+  "contributors": [
+    "Yuli <2512975065@qq.com>"
+  ],
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
@@ -17,6 +20,18 @@
   ],
   "devDependencies": {},
   "peerDependencies": {
+    "@koishijs/plugin-http": "^0.6.3",
     "koishi": "^4.18.7"
+  },
+  "koishi": {
+    "description": {
+      "zh": "通过自然语言与AI交互，为 Tsugu 指令执行提供语义理解能力。本项目使用的AI服务为小米MIMO 2.5。",
+      "en": "Interact with AI via natural language for Tsugu command execution"
+    },
+    "service": {
+      "required": ["http"],
+      "optional": [],
+      "implements": ["mimo"]
+    }
   }
 }
