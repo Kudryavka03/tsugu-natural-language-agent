@@ -1,0 +1,22 @@
+{
+  "name": "koishi-plugin-tsugu-natural-language-agent",
+  "description": "一个用自然语言去描述执行Tsugu的语句的Agent",
+  "version": "0.0.1",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "dist"
+  ],
+  "license": "MIT",
+  "scripts": {},
+  "keywords": [
+    "chatbot",
+    "koishi",
+    "plugin"
+  ],
+  "devDependencies": {},
+  "peerDependencies": {
+    "koishi": "^4.18.7"
+  }
+}
